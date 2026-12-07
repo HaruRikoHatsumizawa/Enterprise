@@ -52,9 +52,9 @@ nav {
         margin: 0 10px;
         font-size: 18px; 
  }
-    nav a:hover {
-        background-color: #1f2a3d;
-             text-decoration: underline; 
+.navbar .nav-link:hover {
+    background-color: #1f2a3d;
+    border-radius: 5px;
 }
     button {
         font-family: cursive;
@@ -208,4 +208,12 @@ main {
     background-color: #101826;
     margin-top: 60px;
     padding-top: 60px;
+}
+img {
+    width: 66%;
+    height: auto;
+}
+.navbar-brand img {
+  height: clamp(50px, 6vw, 80px);
+    width: auto;
 }
