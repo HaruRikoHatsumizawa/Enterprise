@@ -1,219 +1,172 @@
+/* ============ Colors (change them here and the whole site follows) ============ */
+:root {
+    --navy:   #0f172a;   /* navbar and footer */
+    --panel:  #121a29;   /* section boxes */
+    --card:   #0e1624;   /* service cards */
+    --text:   #e7edf5;
+    --accent: #4FA3E3;   /* same blue as the logo */
+    --accent-hover: #7bbcee;
+}
+
+/* ============ Base ============ */
 html {
     scroll-behavior: smooth;
 }
+
 body {
     margin: 0;
-}
-main {
-    padding: 2rem;
-    background: linear-gradient(to bottom, #223043, #101826);
-}
-header {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    background-color: #0f172a;
-    color: #e5eef8;
-    padding: 20px;
-    text-align: center;
-    margin-bottom: 0;
-    position: fixed;
-    width: 100%;
-    top: 0;
-    z-index: 10;
-}
-.logo {
-    position: absolute;
-    left: 20px;
-    top: 50%;
-    transform: translateY(-50%);
-    font-size: clamp(18px, 2.5vw, 28px);
-    font-weight: bold;
-    font-family: 'Times New Roman', Times, serif;
-    line-height: 1;
+    font-family: 'Barlow', sans-serif;
+    color: var(--text);
+    background-color: #101826;
 }
 
-.logo-img {
-    height: clamp(96px, 12vw, 168px);
+h1, h2 {
+    font-family: 'Barlow Semi Condensed', 'Barlow', sans-serif;
+    font-weight: 700;
+}
+
+a {
+    color: var(--accent);
+}
+a:hover {
+    color: var(--accent-hover);
+}
+
+/* ============ Navbar ============ */
+.navbar {
+    background-color: var(--navy);
+}
+
+.navbar-brand img {
+    height: clamp(50px, 6vw, 80px);
     width: auto;
-    display: block;
 }
-nav {
-    display: flex;
-    justify-content: center;
-    gap: 10px;
+
+.navbar .nav-link {
+    font-size: 1.05rem;
+    font-weight: 500;
+    white-space: nowrap;
+    border-radius: 5px;
+    padding: 0.5rem 0.9rem;
+    transition: background-color 0.2s;
 }
-    nav a {
-        
-        font-family: cursive;
-        color: #e5eef8;
-        text-decoration: none;
-        margin: 0 10px;
-        font-size: 18px; 
- }
 .navbar .nav-link:hover {
     background-color: #1f2a3d;
+}
+.navbar .nav-link.active {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+/* ============ Page ============ */
+main {
+    padding-top: 7rem; /* space so the fixed navbar does not cover the first section */
+    background: linear-gradient(to bottom, #223043, #101826);
+    min-height: 100vh;
+}
+
+/* Keeps section titles from hiding under the navbar when you click a menu link */
+section,
+footer {
+    scroll-margin-top: 100px;
+}
+
+/* ============ Section boxes ============ */
+.panel {
+    background-color: var(--panel);
+    padding: 2rem;
     border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(15, 23, 42, 0.35);
 }
-    button {
-        font-family: cursive;
-        color: #e5eef8;
-        text-decoration: none;
-        background-color: #1b2433;
-        padding: 10px 20px;
-        border: none;        cursor: pointer;
-        font-size: 18px;
-        border-radius: 5px;
-        transition: 0.3s;
-  }
-    button:hover {
-        color: #ffffff;
-        background-color: #2b3d57;
-        text-decoration: underline;
-        transform: scale(1.1);
-        margin: 0 20px;
-        border-radius: 20px;
- }
 
-
-img {
-    width: 66%;
-    height: auto;
+.panel h1 {
+    margin-bottom: 1rem;
 }
-.sections {
+
+.lead-text {
+    max-width: 65ch; /* keeps the text lines at a comfortable length */
+    font-size: 1.15rem;
+}
+
+/* ============ Buttons (Bootstrap's blue replaced by the logo blue) ============ */
+.btn-primary {
+    --bs-btn-color: #0f172a;
+    --bs-btn-bg: var(--accent);
+    --bs-btn-border-color: var(--accent);
+    --bs-btn-hover-color: #0f172a;
+    --bs-btn-hover-bg: var(--accent-hover);
+    --bs-btn-hover-border-color: var(--accent-hover);
+    --bs-btn-active-color: #0f172a;
+    --bs-btn-active-bg: var(--accent-hover);
+    --bs-btn-active-border-color: var(--accent-hover);
+    font-weight: 600;
+}
+
+.btn-outline-light {
+    font-weight: 600;
+}
+
+/* ============ Service cards ============ */
+.service-card {
+    background-color: var(--card);
+    padding: 2rem;
+    border-radius: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+.service-card h2 {
+    font-size: 1.6rem;
+    text-align: center;
+}
+.service-icon {
+    display: block;
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+}
+
+/* ============ Contact ============ */
+.contact-item {
     display: flex;
-    flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 2rem;
+    gap: 1rem;
 }
-.About {
-    background-color: #121a29;
-    padding: 2rem;
-    color: #e7edf5;
-    box-shadow: 0 4px 8px rgba(15, 23, 42, 0.35);
-    text-align: center;
-    width: 80%;
-    scroll-margin-top: 100px;
-    border-radius: 5px;
+.contact-icon {
+    font-size: 2.5rem;
+    color: var(--accent);
 }
-.Services {
-    background-color: #121a29;
-    padding: 2rem;
-    box-shadow: 0 4px 8px rgba(15, 23, 42, 0.35);
-    width: 80%;
-    scroll-margin-top: 100px;
-    display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
-    flex-wrap: wrap;
-    justify-content: space-around;
-    align-items: stretch;
-    color: #e7edf5;
-    border-radius: 5px;
+.contact-label {
+    display: block;
+    font-size: 0.9rem;
+    opacity: 0.75;
 }
-.Services h1 {
-    width: 100%;
-    text-align: center;
-}
-.Services h2 {
-    text-align: center;
-}
-.Industrial {
-    background-color: #0e1624;
-    padding: 2rem;
-    border-radius: 20px;
-    flex: 1;
-}
-.Operational {
-    background-color: #0e1624;
-    padding: 2rem;
-    border-radius: 20px;
-    flex: 1;
-}
-.Automation {
-    background-color: #0e1624;
-    padding: 2rem;
-    border-radius: 20px;
-    flex: 1;
-}
-.Energy {
-    background-color: #0e1624;
-    padding: 2rem;
-    border-radius: 20px;
-    flex: 1;
-}
-.Contact {
-    background-color: #121a29;
-    padding: 2rem;
-    color: #e7edf5;
-    box-shadow: 0 4px 8px rgba(15, 23, 42, 0.35);
-    text-align: center;
-    width: 80%;
-    scroll-margin-top: 100px;
-    display: flex;
-    flex-direction: row;
-    gap: 1.5rem;
-    flex-wrap: wrap;
-    justify-content: space-around;
-    align-items: stretch;
-    border-radius: 5px;
-}
-.Contact h1 {
-    width: 100%;
-    text-align: center;
-}
-.zap {
-    background-color: #121a29;
-    display: flex;
-    flex-direction: row;
-    gap: 1.5rem;
-    flex-wrap: wrap;
-    justify-content: space-around;
-    align-items: stretch;
-  }
-.icon1 {
-    width: 50px;
-    height: 50px;
+.contact-item a {
+    font-size: 1.1rem;
+    font-weight: 500;
+    word-break: break-word;
 }
 
-.email {
-    background-color: #121a29;
-    display: flex;
-    flex-direction: row;
-    gap: 1.5rem;
-    flex-wrap: wrap;
-    justify-content: space-around;
-    align-items: stretch;
-}
-.Footer {
-    background-color: #0f172a;
+/* ============ Footer ============ */
+.footer {
+    background-color: var(--navy);
     color: #e5eef8;
-    text-align: center;
-    padding: 5px;
-    display: flex;
-    justify-content: center;
-    flex-direction: row;
-    margin-top: 0;
     font-size: 14px;
 }
 
-main {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    min-height: calc(100vh - 60px);
-    background-color: #101826;
-    margin-top: 60px;
-    padding-top: 60px;
-}
-img {
-    width: 66%;
-    height: auto;
-}
-.navbar-brand img {
-  height: clamp(50px, 6vw, 80px);
-    width: auto;
+/* ============ Respect people who disable animations ============ */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    .service-card {
+        transition: none;
+    }
+    .service-card:hover {
+        transform: none;
+    }
 }
