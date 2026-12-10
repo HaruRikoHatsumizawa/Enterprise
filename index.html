@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nical Industrial Solutions: industrial, operational, automation and energy solutions.">
+    <title>Nical Industrial Solutions</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-root-margin="0px 0px -40%" tabindex="0">
+
+    <nav id="navbar" class="navbar navbar-expand-md fixed-top" data-bs-theme="dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="images/Logo-m.png" alt="Nical">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" title="Open menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="menu">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#about">About us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#footer">Footer</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container pb-5 d-flex flex-column gap-4">
+
+            <section class="box text-center" id="about">
+                <h1>Our Values</h1>
+                <p class="mx-auto text">To deliver complete solutions, coupled with a transparent and professional process, seeking to provide the client with the most efficient solution through cutting-edge technological partnerships.</p>
+                <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+                    <a class="btn btn-primary btn-lg" href="#contact">Talk to us</a>
+                    <a class="btn btn-outline-light btn-lg" href="#services">See our services</a>
+                </div>
+            </section>
+
+            <section class="box" id="services">
+                <h1 class="text-center mb-4">Services</h1>
+                <div class="row g-4">
+                    <div class="col-12 col-md-6">
+                        <div class="service h-100">
+                            <i class="bi bi-building-gear icon"></i>
+                            <h2>Industrial</h2>
+                            <p>Through the multidisciplinary experience of our team members and partners, we aim to carry out all activities with mastery, bringing safety and productivity to our actions and, for the client, providing peace of mind and the assurance that their facilities are in good hands.</p>
+                            <button type="button" class="btn btn-outline-light btn-more" data-service="industrial">Learn more</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="service h-100">
+                            <i class="bi bi-graph-up-arrow icon"></i>
+                            <h2>Operational</h2>
+                            <p>Through established methodologies (Lean Manufacturing, TPM, Six Sigma...), we aim to develop effective solutions for the client, either through consulting or through complete projects that start with a case study and end with the implementation of the solution.</p>
+                            <button type="button" class="btn btn-outline-light btn-more" data-service="operational">Learn more</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="service h-100">
+                            <i class="bi bi-cpu icon"></i>
+                            <h2>Automation</h2>
+                            <p>Always aiming for a complete solution, we don't limit ourselves to developing computational logic; we propose structured solutions that can include everything from field repeater devices to automation server racks.</p>
+                            <button type="button" class="btn btn-outline-light btn-more" data-service="automation">Learn more</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="service h-100">
+                            <i class="bi bi-lightning-charge icon"></i>
+                            <h2>Energy</h2>
+                            <p>In this dynamic world, which is increasingly demanding when it comes to environmental issues, we aim to develop solutions that maximize energy efficiency, reducing energy costs and CO² emissions.</p>
+                            <button type="button" class="btn btn-outline-light btn-more" data-service="energy">Learn more</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="box" id="contact">
+                <h1 class="text-center mb-4">Contact us</h1>
+                <div class="row g-4 justify-content-center">
+                    <div class="col-12 col-md-6">
+                        <div class="item">
+                            <i class="bi bi-whatsapp item-icon"></i>
+                            <div>
+                                <span class="item-label">WhatsApp</span>
+                                <a href="https://wa.me/5519981265765" target="_blank" rel="noopener noreferrer">+55 19 98126.5765</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="item">
+                            <i class="bi bi-envelope item-icon"></i>
+                            <div>
+                                <span class="item-label">Email</span>
+                                <a href="mailto:nical.projetos@gmail.com">nical.projetos@gmail.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="my-4">
+
+                <form id="form" class="mx-auto form-box" novalidate>
+                    <h2 class="h4 text-center mb-3">Or send us a message</h2>
+
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" class="form-control" id="name" autocomplete="name">
+                        <div class="invalid-feedback"></div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" autocomplete="email">
+                        <div class="invalid-feedback"></div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" rows="4" maxlength="500"></textarea>
+                        <div class="invalid-feedback"></div>
+                        <div class="form-text text-end"><span id="count">0</span>/500</div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-lg w-100">Review message</button>
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+    <div class="modal fade" id="modal-send" tabindex="-1" data-bs-theme="dark">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title h5" id="modal-send-title">Your message is ready</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" title="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="mb-1"><strong>Name:</strong> <span id="sum-name"></span></p>
+                    <p class="mb-1"><strong>Email:</strong> <span id="sum-email"></span></p>
+                    <p class="mb-0"><strong>Message:</strong></p>
+                    <p id="sum-message" class="msg"></p>
+                    <p class="small opacity-75 mb-0">The message is sent only when you press send in WhatsApp or in your email app.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">Edit</button>
+                    <a id="btn-email" class="btn btn-outline-light" href="#">
+                        <i class="bi bi-envelope"></i> Send by email
+                    </a>
+                    <a id="btn-whatsapp" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+                        <i class="bi bi-whatsapp"></i> Send on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal-service" tabindex="-1" data-bs-theme="dark">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title h4" id="modal-service-title"></h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" title="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <i id="modal-service-icon" class="bi icon"></i>
+                    <ul id="modal-service-list" class="list-unstyled list mb-0"></ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">Close</button>
+                    <a id="modal-service-contact" class="btn btn-primary" href="#contact">Talk to us</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer text-center py-3" id="footer">
+        <p class="mb-0">Nical Soluções Industriais &copy; 2026. All rights reserved. - Brazil - UTC-3.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
