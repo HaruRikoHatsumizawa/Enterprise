@@ -1,14 +1,12 @@
-/* ============ Colors (change them here and the whole site follows) ============ */
 :root {
-    --navy:   #0f172a;   /* navbar and footer */
-    --panel:  #121a29;   /* section boxes */
-    --card:   #0e1624;   /* service cards */
+    --navy:   #0f172a;
+    --panel:  #121a29;
+    --card:   #0e1624;
     --text:   #e7edf5;
-    --accent: #4FA3E3;   /* same blue as the logo */
+    --accent: #4FA3E3;
     --accent-hover: #7bbcee;
 }
 
-/* ============ Base ============ */
 html {
     scroll-behavior: smooth;
 }
@@ -32,7 +30,6 @@ a:hover {
     color: var(--accent-hover);
 }
 
-/* ============ Navbar ============ */
 .navbar {
     background-color: var(--navy);
 }
@@ -48,47 +45,45 @@ a:hover {
     white-space: nowrap;
     border-radius: 5px;
     padding: 0.5rem 0.9rem;
-    transition: background-color 0.2s;
+    letter-spacing: 0;
+    transition: background-color 0.2s, letter-spacing 0.2s;
 }
 .navbar .nav-link:hover {
     background-color: #1f2a3d;
+    letter-spacing: 1.5px;
 }
 .navbar .nav-link.active {
     color: var(--accent);
     font-weight: 600;
 }
 
-/* ============ Page ============ */
 main {
-    padding-top: 7rem; /* space so the fixed navbar does not cover the first section */
+    padding-top: 7rem;
     background: linear-gradient(to bottom, #223043, #101826);
     min-height: 100vh;
 }
 
-/* Keeps section titles from hiding under the navbar when you click a menu link */
 section,
 footer {
     scroll-margin-top: 100px;
 }
 
-/* ============ Section boxes ============ */
-.panel {
+.box {
     background-color: var(--panel);
     padding: 2rem;
     border-radius: 5px;
     box-shadow: 0 4px 8px rgba(15, 23, 42, 0.35);
 }
 
-.panel h1 {
+.box h1 {
     margin-bottom: 1rem;
 }
 
-.lead-text {
-    max-width: 65ch; /* keeps the text lines at a comfortable length */
+.text {
+    max-width: 65ch;
     font-size: 1.15rem;
 }
 
-/* ============ Buttons (Bootstrap's blue replaced by the logo blue) ============ */
 .btn-primary {
     --bs-btn-color: #0f172a;
     --bs-btn-bg: var(--accent);
@@ -106,22 +101,36 @@ footer {
     font-weight: 600;
 }
 
-/* ============ Service cards ============ */
-.service-card {
+#about .btn {
+    letter-spacing: 0;
+    transition: letter-spacing 0.2s, background-color 0.15s, color 0.15s, border-color 0.15s;
+}
+#about .btn:hover {
+    letter-spacing: 1.5px;
+}
+
+.service {
+    display: flex;
+    flex-direction: column;
     background-color: var(--card);
     padding: 2rem;
     border-radius: 20px;
     transition: transform 0.3s, box-shadow 0.3s;
 }
-.service-card:hover {
+.service:hover {
     transform: translateY(-6px);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
 }
-.service-card h2 {
+.service h2 {
     font-size: 1.6rem;
     text-align: center;
 }
-.service-icon {
+.service .btn-more {
+    margin-top: auto;
+    align-self: center;
+}
+
+.icon {
     display: block;
     text-align: center;
     font-size: 2.5rem;
@@ -129,44 +138,82 @@ footer {
     margin-bottom: 0.5rem;
 }
 
-/* ============ Contact ============ */
-.contact-item {
+.list li {
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+    padding: 0.4rem 0;
+}
+.list i {
+    color: var(--accent);
+}
+
+.item {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 1rem;
 }
-.contact-icon {
+.item-icon {
     font-size: 2.5rem;
     color: var(--accent);
 }
-.contact-label {
+.item-label {
     display: block;
     font-size: 0.9rem;
     opacity: 0.75;
 }
-.contact-item a {
+.item a {
     font-size: 1.1rem;
     font-weight: 500;
     word-break: break-word;
 }
 
-/* ============ Footer ============ */
 .footer {
     background-color: var(--navy);
     color: #e5eef8;
     font-size: 14px;
 }
 
-/* ============ Respect people who disable animations ============ */
+.form-box {
+    max-width: 560px;
+    text-align: left;
+}
+
+.form-control {
+    background-color: var(--card);
+    border-color: #2b3d57;
+    color: var(--text);
+}
+.form-control:focus {
+    background-color: var(--card);
+    color: var(--text);
+    border-color: var(--accent);
+    box-shadow: 0 0 0 0.2rem rgba(79, 163, 227, 0.25);
+}
+
+.form-text {
+    color: #a7b1bc;
+}
+
+.modal-content {
+    background-color: var(--panel);
+}
+.msg {
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
     }
-    .service-card {
+    .service,
+    .navbar .nav-link,
+    #about .btn {
         transition: none;
     }
-    .service-card:hover {
+    .service:hover {
         transform: none;
     }
 }
